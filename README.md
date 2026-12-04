@@ -115,7 +115,7 @@ Copyright © HEIGHTEN. All Rights Reserved.
 ```text
 /
 ├─ index.html    # GitHub Pagesの起動ファイル
-├─ .build/       # HEIGHTEN v1.4.10 本体の圧縮データ
+├─ .build/       # HEIGHTEN v1.4.10 本体の圧縮データ（PWA v1.5.0で利用）
 ├─ README.md     # このファイル
 ├─ LICENSE.txt   # 利用条件
 └─ .nojekyll     # GitHub Pages用
@@ -132,3 +132,7 @@ GitHub のリポジトリ設定から **Settings → Pages** を開き、公開�
 ---
 
 HEIGHTEN is a browser-based Mixed Game Poker trainer.
+
+## PWA（v1.5.0）
+
+HOMEのINSTALL APPから対応ブラウザでインストールできます。iOSではSafariの共有メニューからホーム画面に追加してください。初回のオフライン準備完了後はネット接続なしで練習できます。更新版は既存のHEIGHTEN画面をすべて閉じた後に有効になります。既存のゲーム本体と保存形式は変更していません。

@@ -1,0 +1,10 @@
+.heighten-pwa-controls {display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; flex:0 1 auto;}
+.heighten-pwa-controls .heighten-install-button {font-size:12px; min-height:42px; padding:9px 13px; white-space:nowrap; letter-spacing:.08em;}
+.heighten-pwa-controls .heighten-install-button[hidden] {display:none!important;}
+.heighten-pwa-status {font-size:11px; color:var(--muted,#9eb0a9);}
+.heighten-pwa-dialog {width:min(440px,calc(100% - 32px)); padding:24px; border:1px solid var(--line-strong,#d2bb78); border-radius:14px; background:var(--panel,#0c1c16); color:var(--text,#f1f2ec); box-shadow:0 18px 60px #0008;}
+.heighten-pwa-dialog::backdrop {background:#000a;}
+.heighten-pwa-dialog h2 {margin:0 0 12px; font-size:17px; letter-spacing:.08em; color:var(--gold-strong,#ead595);}
+.heighten-pwa-dialog p {line-height:1.8; font-size:14px;}
+.heighten-pwa-dialog form {display:flex; justify-content:flex-end;}
+@media(max-width:680px){.heighten-pwa-controls {width:100%;}}

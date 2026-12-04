@@ -15,9 +15,9 @@
 (async()=>{
   try{
     if(typeof DecompressionStream==='undefined') throw new Error('This browser does not support gzip decompression.');
-    const files=['q00','q01','q02','q03','q04a','q04b','q05','q06','q07a','q07b','q08'];
+    const files=["q00","q01","q02","q03","q04","q05","q06","q07","q08","q09","q10"];
     const parts=await Promise.all(files.map(async(file)=>{
-      const path=`.build/v149/${file}`;
+      const path=`.build/v1410/${file}`;
       const response=await fetch(path,{cache:'no-store'});
       if(!response.ok) throw new Error(`Failed to load ${path}`);
       return (await response.text()).trim();
